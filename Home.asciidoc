@@ -1,0 +1,4 @@
+= `lsdtopytools`: a Python and command-line framework to run and develop topographic analysis
+Boris Gailleton <b.gailleton@sms.ed.ac.uk>
+
+This wiki page (will) explain how to (i) install the code, (ii) use out-of-the-box command-line tools, (iii) use the python interface and (iv) a development guide. At the moment it probably does not show much yet... I am working on it!
